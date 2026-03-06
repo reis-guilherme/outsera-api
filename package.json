@@ -1,0 +1,21 @@
+{
+  "name": "outsera-api",
+  "version": "1.0.0",
+  "description": "Projeto automacao API - Outsera",
+  "license": "ISC",
+  "author": "Guilherme Teixeira",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "10.3.0",
+    "allure-commandline": "^2.37.0",
+    "allure-cypress": "^3.5.0",
+    "cypress": "15.11.0",
+    "cypress-ajv-schema-validator": "2.0.2",
+    "cypress-plugin-api": "2.11.2",
+    "dotenv": "^17.3.1"
+  }
+}
