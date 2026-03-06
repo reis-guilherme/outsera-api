@@ -28,7 +28,7 @@ describe('Login na aplicação', () => {
           "x-api-key": Cypress.env('API_KEY')
       },
       body: {
-        email: "outsera@api.com",
+        email: "outsera-test@api.com",
         password: "outsera"
       },
       failOnStatusCode: false
